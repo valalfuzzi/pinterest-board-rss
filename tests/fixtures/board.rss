@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?><rss xmlns:atom="http://www.w3.org/2005/Atom" version="2.0">
+    <channel>
+        <title>Cozy desk ideas</title>
+        <link>https://www.pinterest.com/example-user/cozy-desk-ideas</link>
+        <description>Invented sample board for tests.</description>
+        <atom:link href="https://www.pinterest.com/example-user/cozy-desk-ideas.rss" rel="self"></atom:link>
+        <language>en-us</language>
+        <lastBuildDate>Mon, 07 Dec 2026 10:00:00 GMT</lastBuildDate>
+        <item>
+            <title>Small desk, big plants</title>
+            <link>https://www.pinterest.com/pin/1000000000000000001/</link>
+            <description>&lt;a href=&quot;https://www.pinterest.com/pin/1000000000000000001/&quot;&gt;&lt;img src=&quot;https://i.pinimg.com/236x/aa/bb/cc/sample-01.jpg&quot;&gt;&lt;/a&gt;Small desk, big plants &amp;amp; a lamp. &lt;a class=&quot;pintag&quot; href=&quot;/explore/desk/&quot;&gt;#desk&lt;/a&gt;</description>
+            <pubDate>Sat, 05 Dec 2026 18:30:00 GMT</pubDate>
+            <guid>https://www.pinterest.com/pin/1000000000000000001/</guid>
+        </item>
+        <item>
+            <title> </title>
+            <link>https://www.pinterest.com/pin/1000000000000000002/</link>
+            <description>&lt;a href=&quot;https://www.pinterest.com/pin/1000000000000000002/&quot;&gt;&lt;img src=&quot;https://i.pinimg.com/236x/dd/ee/ff/sample-02.png&quot;&gt;&lt;/a&gt; </description>
+            <pubDate>Fri, 04 Dec 2026 09:15:00 GMT</pubDate>
+            <guid>https://www.pinterest.com/pin/1000000000000000002/</guid>
+        </item>
+        <item>
+            <title>Text-only pin</title>
+            <link>https://www.pinterest.com/pin/1000000000000000003/</link>
+            <description>No picture on this one.</description>
+            <pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate>
+            <guid>https://www.pinterest.com/pin/1000000000000000003/</guid>
+        </item>
+    </channel>
+</rss>
